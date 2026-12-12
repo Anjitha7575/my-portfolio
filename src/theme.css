@@ -1,0 +1,134 @@
+/* Warm illustrated portfolio palette
+:root {
+  --bg: #fff4e5;
+  --panel: rgba(255, 250, 242, 0.94);
+  --panel-2: #ffe4c8;
+  --accent: #d94f08;
+  --accent-text: #fffaf2;
+  --blue: #f6c98d;
+  --blue-dark: #f3b777;
+  --text: #20160f;
+  --soft: #50372a;
+  --muted: #8c6d55;
+  --line: rgba(128, 78, 37, 0.16);
+  --open: #5b9e42;
+} */
+
+/* Dark navy + cyan palette */
+:root {
+  --bg: #020B18;
+  --panel: #071A2F;
+  --panel-2: #0B2542;
+
+  /* --accent: #00E5FF;   */
+  --accent: #369ddd;
+  --accent-text: #001521;
+
+  --blue: #00AEEF;
+  --blue-dark: #0066CC;
+
+  --text: #FFFFFF;
+  --soft: #E0F2FE;
+  --muted: #A5C3D9;
+
+  --line: rgba(0, 229, 255, 0.25);
+  --open: #52F2B3;
+}
+
+
+/* Additional colors referenced by styles.css; keep palette centralized here. */
+:root {
+  --css-rgba-5-7-12-0p92: rgba(5, 7, 12, 0.92);
+  --css-rgba-5-7-12-0p7: rgba(5, 7, 12, 0.7);
+  --css-rgba-5-7-12-0p0: rgba(5, 7, 12, 0.0);
+  --css-rgba-5-7-12-0p55: rgba(5, 7, 12, 0.55);
+  --css-rgba-7-9-15-0p4: rgba(7, 9, 15, 0.4);
+  --css-rgba-13-17-27-0p9: rgba(13, 17, 27, 0.9);
+  --css-white: #FFFFFF;
+  --css-rgba-48-185-245-0p62: rgba(48, 185, 245, 0.62);
+  --css-rgba-9-48-82-0p96: rgba(9, 48, 82, 0.96);
+  --css-rgba-5-31-57-0p96: rgba(5, 31, 57, 0.96);
+  --css-rgba-255-255-255-0p05: rgba(255, 255, 255, 0.05);
+  --css-rgba-0-0-0-0p18: rgba(0, 0, 0, 0.18);
+  --css-hex-24324f: #E0F2FE;
+  --css-hex-0e1424: #E0F2FE;
+  --css-hex-5a4120: #E0F2FE;
+  --css-hex-1a140c: #E0F2FE;
+  --css-rgba-0-0-0-0p3: rgba(0, 0, 0, 0.3);
+  --css-rgba-5-7-12-0p95: rgba(5, 7, 12, 0.95);
+  --css-rgba-5-7-12-0p35: rgba(5, 7, 12, 0.35);
+  --css-rgba-5-7-12-0p2: rgba(5, 7, 12, 0.2);
+  --css-hex-fffaf0: #0B2542;
+  --css-hex-fff0dc: #0B2542;
+  --css-hex-f9e2c4: #0B2542;
+  --css-rgba-130-82-42-0p13: rgba(0, 229, 255, 0.13);
+  --css-rgba-255-250-242-0p91: rgba(7, 26, 47, 0.91);
+  --css-rgba-91-49-15-0p08: rgba(0, 229, 255, 0.08);
+  --css-hex-3e2b1e: #E0F2FE;
+  --css-hex-fff: #FFFFFF;
+  --css-hex-b83f05: #E0F2FE;
+  --css-rgba-255-255-255-0p4: rgba(255, 255, 255, 0.4);
+  --css-rgba-255-242-222-0p98: rgba(2, 11, 24, 0.98);
+  --css-rgba-255-242-222-0p92: rgba(2, 11, 24, 0.92);
+  --css-rgba-255-242-222-0p4: rgba(2, 11, 24, 0.40);
+  --css-rgba-255-242-222-0p0: rgba(2, 11, 24, 0.00);
+  --css-rgba-87-43-15-0p12: rgba(0, 229, 255, 0.12);
+  --css-hex-342216: #E0F2FE;
+  --css-hex-f2f8ff: #F2F8FF;
+  --css-rgba-255-249-239-0p8: rgba(7, 26, 47, 0.80);
+  --css-hex-54331f: #E0F2FE;
+  --css-rgba-143-84-34-0p18: rgba(0, 229, 255, 0.18);
+  --css-hex-3f2b1e: #E0F2FE;
+  --css-hex-8b5c37: #E0F2FE;
+  --css-hex-2e2016: #E0F2FE;
+  --css-rgba-255-249-239-0p6: rgba(7, 26, 47, 0.60);
+  --css-rgba-255-250-242-0p92: rgba(7, 26, 47, 0.92);
+  --css-hex-47301f: #E0F2FE;
+  --css-rgba-130-82-42-0p16: rgba(0, 229, 255, 0.16);
+  --css-hex-fffaf2: #0B2542;
+  --css-rgba-78-40-10-0p12: rgba(0, 229, 255, 0.12);
+  --css-hex-ffe4c8: #0B2542;
+  --css-rgba-130-82-42-0p15: rgba(0, 229, 255, 0.15);
+  --css-hex-21170f: #E0F2FE;
+  --css-hex-76563e: #E0F2FE;
+  --css-rgba-255-250-242-0p95: rgba(7, 26, 47, 0.95);
+  --css-rgba-130-82-42-0p13: rgba(0, 229, 255, 0.13);
+  --css-rgba-101-58-19-0p055: rgba(0, 229, 255, 0.06);
+  --css-rgba-48-185-245-0p58: rgba(48, 185, 245, 0.58);
+  --css-rgba-8-42-73-0p97: rgba(8, 42, 73, 0.97);
+  --css-rgba-4-27-52-0p97: rgba(4, 27, 52, 0.97);
+  --css-rgba-255-255-255-0p035: rgba(255, 255, 255, 0.035);
+  --css-rgba-0-0-0-0p16: rgba(0, 0, 0, 0.16);
+  --css-rgba-0-216-245-0p11: rgba(0, 216, 245, 0.11);
+  --css-rgba-0-216-245-0p2: rgba(0, 216, 245, 0.2);
+  --css-hex-66eaff: #A5C3D9;
+  --css-hex-ffe0c1: #0B2542;
+  --css-hex-a83b05: #E0F2FE;
+  --css-hex-d9a64f: #A5C3D9;
+  --css-rgba-255-231-205-0p4: rgba(0, 229, 255, 0.40);
+  --css-hex-8dbce8: #A5C3D9;
+  --css-hex-274d87: #E0F2FE;
+  --css-hex-c5a6cb: #A5C3D9;
+  --css-hex-78618f: #E0F2FE;
+  --css-hex-f7c78e: #A5C3D9;
+  --css-hex-d96a35: #E0F2FE;
+  --css-hex-fff8e9: #0B2542;
+  --css-rgba-70-35-15-0p2: rgba(0, 229, 255, 0.20);
+  --css-hex-fff3a4: #0B2542;
+  --css-rgba-65-172-235-0p18: rgba(65, 172, 235, 0.18);
+  --css-rgba-10-61-96-0p65: rgba(10, 61, 96, 0.65);
+  --css-hex-9ed5f3: #A5C3D9;
+  --css-hex-fff4e6: #0B2542;
+  --css-hex-f2ddc6: #0B2542;
+  --css-hex-513722: #E0F2FE;
+  --css-rgba-80-40-10-0p08: rgba(0, 229, 255, 0.08);
+  --css-hex-281a10: #E0F2FE;
+  --css-hex-89674e: #E0F2FE;
+  --css-hex-d78c4e: #A5C3D9;
+  --css-hex-b44a0b: #E0F2FE;
+  --css-hex-87512b: #E0F2FE;
+  --css-rgba-130-82-42-0p12: rgba(0, 229, 255, 0.12);
+  --css-rgba-255-242-222-0p98: rgba(2, 11, 24, 0.98);
+  --css-rgba-255-242-222-0p87: rgba(2, 11, 24, 0.87);
+  --css-rgba-255-242-222-0p15: rgba(2, 11, 24, 0.15);
+}
