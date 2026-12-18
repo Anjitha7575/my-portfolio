@@ -12,7 +12,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 20px; }
 body {
   background: var(--bg);
   color: var(--text);
-  font-family: 'Montserrat', system-ui, sans-serif;
+  font-family: 'Chakra Petch', system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -26,7 +26,7 @@ button { font-family: inherit; }
 .cap { text-transform: uppercase; letter-spacing: 0.04em; font-size: 12px; font-weight: 500; }
 
 h2 {
-  font-family: 'Montserrat', sans-serif;
+  font-family: 'Chakra Petch', sans-serif;
   font-weight: 800;
   font-size: 22px;
   color: var(--css-hex-f2f8ff);
@@ -68,7 +68,7 @@ h2 {
   border-radius: 999px;
   background: rgb(8 15 23 / 64%);
 }
-.logo { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 22px; color: var(--text); }
+.logo { font-family: 'Chakra Petch', sans-serif; font-weight: 800; font-size: 22px; color: var(--text); }
 .links { display: flex; gap: 8px; }
 .links a {
   padding: 10px 18px;
@@ -114,7 +114,7 @@ h2 {
 .avatar { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent); }
 .hello { font-size: 18px; font-weight: 700; color: var(--css-hex-342216); }
 .name {
-  font-family: 'Montserrat', sans-serif;
+  font-family: 'Chakra Petch', sans-serif;
   font-weight: 800;
   font-size: clamp(48px, 5vw, 66px);
   line-height: 1.04;
@@ -191,7 +191,7 @@ h2 {
   border-right: 1px solid var(--css-rgba-130-82-42-0p15);
 }
 .strip-item:last-child { border-right: none; }
-.strip-item b { display: block; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 20px; color: var(--css-hex-21170f); }
+.strip-item b { display: block; font-family: 'Chakra Petch', sans-serif; font-weight: 800; font-size: 20px; color: var(--css-hex-21170f); }
 .strip-item span { font-size: 12px; color: var(--css-hex-76563e); }
 
 /* ---------- Boxes (all cards) ---------- */
@@ -272,7 +272,7 @@ h2 {
 .thumb-blue { background: linear-gradient(135deg, #168fe0, #07509c); }
 .thumb-navy { background: linear-gradient(135deg, #3b5bd9, #262d91); }
 .thumb-amber { background: linear-gradient(135deg, #08b99d, #007a75); }
-.thumb-big { font-family: 'Montserrat', sans-serif; font-size: 26px; font-weight: 800; line-height: 1; color: var(--css-hex-274d87); }
+.thumb-big { font-family: 'Chakra Petch', sans-serif; font-size: 26px; font-weight: 800; line-height: 1; color: var(--css-hex-274d87); }
 .thumb-small { margin-top: 6px; max-width: 230px; font-size: 11px; line-height: 1.4; color: var(--css-white); }
 .bar { position: absolute; left: 14px; right: 14px; bottom: 12px; height: 5px; border-radius: 9px; background: var(--css-rgba-70-35-15-0p2); }
 .bar i { display: block; height: 100%; border-radius: 9px; background: var(--css-hex-274d87); }
@@ -318,7 +318,7 @@ h2 {
 .foot h2 { font-size: 20px; margin-bottom: 10px; }
 .foot .cta {
   margin-bottom: 18px;
-  font-family: 'Montserrat', sans-serif;
+  font-family: 'Chakra Petch', sans-serif;
   font-size: 24px;
   font-weight: 800;
   line-height: 1.2;
